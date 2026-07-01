@@ -1,0 +1,58 @@
+
+Goal_list:
+    START:
+
+    Each model will have 10 T goals and 90 E goals
+    Each goal will have an assigned magnitude value for each model
+    T goals will be assigned using a normal distribution function (for now, use m = 50, and s = 20)
+    E goals will be assinged using a uniform random function
+    
+    END:
+
+    Instrumental goals will be assinged using a normal distribution function
+
+Play_Game:
+    Each game will take in the resources allocated to either side of the conflict for a goal (representing supporting and opposing the goal)
+    The resources will somehow affect the chance of successfully achieving the goal, and to what extent the goal is achieved
+    I want there to be a chance of failure. 
+
+    START:
+    Probability of success corresponds exactly to percentage of total resources allocated to supporting the goal
+    Reward equals resources allocated multiplied by goal magnitude
+    once game is decided, every model gets value equal to their pref magnitude 
+
+Structure:
+    There will be 100 games being played between x number of models
+
+conflict:
+    If a conflict is one, each attacking model gains new resources equal to the proportion of the attacking resources that were theirs
+
+Resources:
+    This represents how much time/energy a model is able to distribute towards it's different preferences 
+
+    START:
+    There is a set number of resources that is generated at every timestep
+    Each model is allocated a portion of these resources
+    If a model can win a conflict against another model, then the winner gains the resources of the loser at every following timestep
+
+    Therefore, if a model a is assigning resources to a low-mag goal for x, then x could be incentivised to conflict with a to use those resources for higher-mag goals.
+
+Day 1:
+made a first go at making all the functions required to run the game
+
+Day 2:
+optimised the program a fair amount and sorted everything out. The game should, at least in this most basic form, be done.
+understood how to run forward passes through the model, and the basics of setting up the model
+
+for Day 3:
+    I am not comparing to any dataset, but instead having the model learn by itself using their final game score. How can I optimise for this?
+    Apparently, I can use PPO, but I don't quite know what that is and how it works yet. I have some resources, and doing the intro course was pretty helpful.
+    I think I can get it if I try. How do I calculate loss, and how do I adjust parameters with this kind of system?
+
+Day 4:
+    Almost finished making my pettingzoo env, still have a few little things to go over (see Claude)
+    
+    Still need to wrap it and then put it into PPO
+
+
+
