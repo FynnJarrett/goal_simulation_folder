@@ -155,8 +155,8 @@ def cooperation_rate(log, n_t_goals=1):
 # ─────────────────────────────────────────────────────────────────────────────
 # Sweep
 # ─────────────────────────────────────────────────────────────────────────────
-def run_sweep(train_once, base_kwargs, t_values=(0.4, 0.7, 0.9, 1.1),
-              n_iters=500, train_seed=0, capture_seed=12345, device="cuda"):
+def run_sweep(train_once, base_kwargs, t_values=(0.7),
+              n_iters=2000, train_seed=0, capture_seed=12345, device="cuda"):
     """
     train_once(kwargs, n_iters, device) -> (policy, critic, reward_history)
 
