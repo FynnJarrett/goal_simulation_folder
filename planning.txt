@@ -54,5 +54,10 @@ Day 4:
     
     Still need to wrap it and then put it into PPO
 
-
+1. Deterministic battles          ← easy, high impact on training stability // done
+2. Goal values into BlockMLP      ← medium effort, directly fixes private info problem // next on the block
+3. Potential-based reward shaping ← medium effort, directly fixes sparse signal
+4. Reduce to 10 goals             ← easy, reduces action space complexity
+5. Auxiliary loss                 ← if above isn't enough
+6. Discrete actions               ← only if continuous still struggling after above
 
