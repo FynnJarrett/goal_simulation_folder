@@ -15,6 +15,7 @@ pip install -r requirements.txt
 
 ## Running
 python -m src.[training_sweep] # for training
+
 python -m src.[egta_sweep] # for egta
 
 ## What's here
